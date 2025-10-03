@@ -8,13 +8,13 @@ meme_dict = {
             "Delulu": "Iluso",
             "Flexear": "Presumir"
             ''Lore'': 'Contexto pasado de algo o alguien''
-            ''Core'': 'Lo que costumbra hacer un animal o algo tierno o chistoso''
+            ''Core'': 'lo que costumbra hacer un animal o algo tierno o chistoso''
             'Boomer': 'Llamar a alguien antiguo o no actualizado'
             'Loser': 'Llamar a alguien perdedor'
             ''
             }
 word = input("Escribe una palabra que no entiendas (¡con mayúsculas!): ")
 if word in meme_dict.keys():
-    # ¿Qué debemos hacer si se encuentra la palabra?
+     print('¿Qué debemos hacer si se encuentra la palabra?')
 else:
-    # ¿Qué hacer si no se encuentra la palabra?
+     print(¿Qué hacer si no se encuentra la palabra?')
